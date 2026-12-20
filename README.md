@@ -4,9 +4,6 @@ A beginner-friendly ATM course project with a C++17 REST backend and a plain
 HTML, CSS, and JavaScript frontend. The backend keeps accounts, transaction
 history, undo records, and the customer queue in memory.
 
-> **Educational demo only:** This is not a real banking system. PINs are stored
-> in memory, the API does not enforce an authenticated session, and requests
-> are not encrypted. Use only the included demo accounts.
 
 ## Features
 
