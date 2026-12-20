@@ -1,0 +1,21 @@
+# Local build products
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# VS Code tasks are optional and machine/workspace-specific.
+/.vscode/
+
+# Unrelated archived project
+/old python/
+/Old python/
+
+# Common temporary files
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
